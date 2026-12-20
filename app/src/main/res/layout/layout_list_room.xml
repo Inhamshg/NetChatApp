@@ -1,0 +1,65 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="wrap_content"
+		android:layout_height="200dp"
+		android:layout_margin="8dp"
+		android:background="@android:color/transparent"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<ImageView
+			android:id="@+id/imageview1"
+			android:focusable="false"
+			android:layout_width="140dp"
+			android:layout_height="200dp"
+			android:src="@drawable/icon_user_profile"
+			android:scaleType="centerCrop"
+			android:translationY="43.0dp" />
+		<LinearLayout
+			android:id="@+id/linear3"
+			android:layout_width="match_parent"
+			android:layout_height="95dp"
+			android:paddingLeft="8dp"
+			android:paddingRight="8dp"
+			android:paddingBottom="5dp"
+			android:background="@android:color/transparent"
+			android:gravity="bottom"
+			android:orientation="vertical"
+			android:translationY="-50.0dp">
+			<TextView
+				android:id="@+id/textview1"
+				android:focusable="false"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:paddingLeft="8dp"
+				android:paddingTop="5dp"
+				android:paddingRight="8dp"
+				android:paddingBottom="5dp"
+				android:background="@android:color/transparent"
+				android:text="This is the style of the group"
+				android:textSize="14sp"
+				android:textColor="#FFFFFF"
+				android:lines="2" />
+			<TextView
+				android:id="@+id/textview2"
+				android:focusable="false"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="8dp"
+				android:layout_marginRight="8dp"
+				android:layout_marginBottom="8dp"
+				android:padding="8dp"
+				android:background="@android:color/transparent"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="Join now"
+				android:textSize="12sp"
+				android:textColor="#FFFFFF" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

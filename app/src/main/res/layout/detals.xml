@@ -1,0 +1,168 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<ScrollView
+		android:id="@+id/vscroll1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+		<LinearLayout
+			android:id="@+id/linear1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="#F5F5F5"
+			android:orientation="vertical">
+			<RelativeLayout
+				android:id="@+id/relativelayout2"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="#000000">
+				<ImageView
+					android:id="@+id/imageview1"
+					android:layout_width="match_parent"
+					android:layout_height="320dp"
+					android:src="@drawable/icon_user_profile"
+					android:scaleType="centerCrop" />
+				<LinearLayout
+					android:id="@+id/linear8"
+					android:layout_width="match_parent"
+					android:layout_height="48dp"
+					android:padding="6dp"
+					android:background="#33000000"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:layout_alignParentTop="true">
+					<ImageView
+						android:id="@+id/imageview3"
+						android:layout_width="36dp"
+						android:layout_height="36dp"
+						android:padding="6dp"
+						android:src="@drawable/icon_arrow_back"
+						android:scaleType="centerInside" />
+					<LinearLayout
+						android:id="@+id/linear9"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1" />
+					<ImageView
+						android:id="@+id/icon_edit_groups"
+						android:layout_width="36dp"
+						android:layout_height="36dp"
+						android:padding="6dp"
+						android:src="@drawable/icon_edit"
+						android:scaleType="centerInside" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear3"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:padding="12dp"
+					android:background="@drawable/ibg"
+					android:gravity="bottom"
+					android:orientation="vertical"
+					android:layout_alignParentBottom="true">
+					<TextView
+						android:id="@+id/textview1"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Channel Name"
+						android:textSize="22sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+					<TextView
+						android:id="@+id/text_total_member"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="0 members"
+						android:textSize="13sp"
+						android:textColor="#FFFFFF" />
+					<TextView
+						android:id="@+id/textview3"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Public group"
+						android:textSize="13sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+			</RelativeLayout>
+			<LinearLayout
+				android:id="@+id/linear4"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:padding="12dp"
+				android:background="#FFFFFF"
+				android:orientation="vertical">
+				<TextView
+					android:id="@+id/text_description"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Channel description goes here..."
+					android:textSize="14sp"
+					android:textColor="#212121" />
+				<TextView
+					android:id="@+id/textview5"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:paddingTop="6dp"
+					android:text="About"
+					android:textSize="12sp"
+					android:textColor="#757575" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear_add_members"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="16dp"
+				android:layout_marginBottom="16dp"
+				android:padding="12dp"
+				android:background="#FFFFFF"
+				android:gravity="center_vertical"
+				android:orientation="horizontal">
+				<ImageView
+					android:id="@+id/imageview2"
+					android:layout_width="26dp"
+					android:layout_height="26dp"
+					android:layout_marginLeft="10dp"
+					android:src="@drawable/icon_add_peoples"
+					android:scaleType="centerInside" />
+				<TextView
+					android:id="@+id/textview6"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:paddingLeft="10dp"
+					android:text="Add Members"
+					android:textSize="14sp"
+					android:textColor="#2196F3" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear5"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="#FFFFFF"
+				android:orientation="vertical">
+				<TextView
+					android:id="@+id/text_number_member"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:paddingLeft="16dp"
+					android:paddingTop="10dp"
+					android:paddingBottom="6dp"
+					android:text="Members"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#212121" />
+				<ListView
+					android:id="@+id/listview1"
+					android:layout_width="match_parent"
+					android:layout_height="400dp"
+					android:padding="8dp"
+					android:choiceMode="none"
+					tools:listitem="@layout/layout_list_users" />
+			</LinearLayout>
+		</LinearLayout>
+	</ScrollView>
+</LinearLayout>

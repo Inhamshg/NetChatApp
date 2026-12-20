@@ -1,0 +1,65 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear5"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:background="#000000"
+		android:orientation="vertical"
+		android:layout_weight="1">
+		<VideoView
+			android:id="@+id/videoview1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:layout_gravity="center_horizontal|center_vertical"
+			android:layout_weight="1" />
+		<ImageView
+			android:id="@+id/imageview1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:src="@drawable/default_image"
+			android:scaleType="centerCrop"
+			android:layout_weight="1" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear6"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="10dp"
+		android:background="#000000"
+		android:orientation="horizontal">
+		<LinearLayout
+			android:id="@+id/linear7"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="5dp"
+			android:padding="6dp"
+			android:background="#1AFFFFFF"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+			<EditText
+				android:id="@+id/edittext2"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:textSize="15sp"
+				android:textColor="#FFFFFF"
+				android:hint="Add a caption..."
+				android:textColorHint="#FFFFFF"
+				android:layout_weight="1" />
+			<ImageView
+				android:id="@+id/image_send_store"
+				android:layout_width="28dp"
+				android:layout_height="28dp"
+				android:padding="4dp"
+				android:src="@drawable/icon_send_grey"
+				android:scaleType="centerCrop" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

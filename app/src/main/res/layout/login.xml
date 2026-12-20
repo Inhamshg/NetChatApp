@@ -1,0 +1,127 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/_coordinator"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/_app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:theme="@style/AppTheme.AppBarOverlay">
+		<androidx.appcompat.widget.Toolbar
+			android:id="@+id/_toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			android:background="?attr/colorPrimary"
+			app:popupTheme="@style/AppTheme.PopupOverlay" />
+	</com.google.android.material.appbar.AppBarLayout>
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		android:background="#000000"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior">
+		<LinearLayout
+			android:id="@+id/linear1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:padding="24dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="vertical">
+			<de.hdodenhof.circleimageview.CircleImageView
+				android:id="@+id/circleimageview1"
+				android:layout_width="120dp"
+				android:layout_height="120dp"
+				android:layout_marginBottom="8dp"
+				android:src="@drawable/main_loho"
+				app:civ_border_width="4dp"
+				app:civ_border_color="#FFFFFF"
+				app:civ_circle_background_color="#FFFFFF"
+				app:civ_border_overlay="true" />
+			<TextView
+				android:id="@+id/textview3"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginBottom="24dp"
+				android:text="Welcome to NetChat"
+				android:textSize="22sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF" />
+			<EditText
+				android:id="@+id/edittext1"
+				android:layout_width="match_parent"
+				android:layout_height="48dp"
+				android:layout_marginBottom="12dp"
+				android:padding="12dp"
+				android:background="#1E1E1E"
+				android:gravity="center_vertical"
+				android:textSize="15sp"
+				android:textColor="#FFFFFF"
+				android:hint="Username"
+				android:textColorHint="#888888" />
+			<EditText
+				android:id="@+id/edittext2"
+				android:layout_width="match_parent"
+				android:layout_height="48dp"
+				android:layout_marginBottom="12dp"
+				android:padding="12dp"
+				android:background="#1E1E1E"
+				android:gravity="center_vertical"
+				android:textSize="15sp"
+				android:textColor="#FFFFFF"
+				android:hint="Email address"
+				android:textColorHint="#888888"
+				android:inputType="textEmailAddress" />
+			<EditText
+				android:id="@+id/edittext3"
+				android:layout_width="match_parent"
+				android:layout_height="48dp"
+				android:layout_marginBottom="20dp"
+				android:padding="12dp"
+				android:background="#1E1E1E"
+				android:gravity="center_vertical"
+				android:textSize="15sp"
+				android:textColor="#FFFFFF"
+				android:hint="Password"
+				android:textColorHint="#888888"
+				android:inputType="textPassword" />
+			<Button
+				android:id="@+id/button1"
+				android:layout_width="match_parent"
+				android:layout_height="52dp"
+				android:layout_marginBottom="12dp"
+				android:background="#2979FF"
+				android:text="Login"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF" />
+			<Button
+				android:id="@+id/button2"
+				android:layout_width="match_parent"
+				android:layout_height="52dp"
+				android:layout_marginBottom="16dp"
+				android:background="#424242"
+				android:text="Create Account"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF" />
+			<TextView
+				android:id="@+id/textview1"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Don't have an account\? Sign up"
+				android:textSize="14sp"
+				android:textColor="#888888" />
+			<TextView
+				android:id="@+id/textview2"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="4dp"
+				android:text="Already have an account\? Login"
+				android:textSize="14sp"
+				android:textColor="#888888" />
+		</LinearLayout>
+	</LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
